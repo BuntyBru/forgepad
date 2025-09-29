@@ -1,0 +1,20 @@
+# Source files
+src/
+tsconfig*.json
+eslint.config.mjs
+
+# Development files
+node_modules/
+.turbo/
+*.log
+
+# Build artifacts (keep dist/)
+!dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
